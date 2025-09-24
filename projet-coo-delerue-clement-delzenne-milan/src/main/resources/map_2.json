@@ -1,0 +1,9 @@
+{
+  "place": "Castle",
+  "name": "Donjon Tower",
+  "start": 1,
+  "end": 6,
+  "distance": 1,
+  "enemySpawnProbability": 0.45,
+  "enemyTypeProbability": 0.45
+}

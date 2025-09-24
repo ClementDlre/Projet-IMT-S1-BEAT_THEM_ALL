@@ -1,0 +1,9 @@
+{
+  "place": "Hell",
+  "name": "Hades Castle",
+  "start": 1,
+  "end": 5,
+  "distance": 1,
+  "enemySpawnProbability": 0.6,
+  "enemyTypeProbability": 1
+}

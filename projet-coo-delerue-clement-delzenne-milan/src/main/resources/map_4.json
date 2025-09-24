@@ -1,0 +1,9 @@
+{
+  "place": "Volcano",
+  "name": "Heart of the Volcano",
+  "start": 1,
+  "end": 5,
+  "distance": 1,
+  "enemySpawnProbability": 0.3,
+  "enemyTypeProbability": 1
+}
